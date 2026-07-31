@@ -529,7 +529,7 @@ ul { list-style: none; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--teal);
-  margin-bottom: 8px;
+  margin-top: 8px;
 }
 
 .board-name {
@@ -537,6 +537,11 @@ ul { list-style: none; }
   font-weight: 700;
   color: var(--navy);
   letter-spacing: -0.01em;
+}
+
+/* Tighten spacing when Advisors follows Directors */
+.board + .board {
+  padding-top: 0;
 }
 
 /* ============================================================
