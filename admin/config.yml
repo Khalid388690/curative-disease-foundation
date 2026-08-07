@@ -34,10 +34,6 @@ collections:
           - { label: "Card 2 Body", name: "card2_body", widget: "text" }
           - { label: "Card 3 Title", name: "card3_title", widget: "string" }
           - { label: "Card 3 Body", name: "card3_body", widget: "text" }
-          - { label: "Card 4 Title", name: "card4_title", widget: "string" }
-          - { label: "Card 4 Body", name: "card4_body", widget: "text" }
-          - { label: "Card 5 Title", name: "card5_title", widget: "string" }
-          - { label: "Card 5 Body", name: "card5_body", widget: "text" }
 
       # --- 2. ABOUT PAGE ---
       - file: "content/about.json"
@@ -59,6 +55,31 @@ collections:
           - { label: "Leadership Eyebrow", name: "leadership_eyebrow", widget: "string" }
           - { label: "Leadership Section Title", name: "leadership_title", widget: "string" }
           - { label: "Leadership Subtitle", name: "leadership_subtitle", widget: "text" }
+          - { label: "Director 1 Name", name: "director1_name", widget: "string" }
+          - { label: "Director 1 Role", name: "director1_role", widget: "string" }
+          - { label: "Director 2 Name", name: "director2_name", widget: "string" }
+          - { label: "Director 2 Role", name: "director2_role", widget: "string" }
+          - { label: "Director 3 Name", name: "director3_name", widget: "string" }
+          - { label: "Director 3 Role", name: "director3_role", widget: "string" }
+          - { label: "Director 4 Name", name: "director4_name", widget: "string" }
+          - { label: "Director 4 Role", name: "director4_role", widget: "string" }
+
+          # Board of Advisors
+          - { label: "Advisors Eyebrow", name: "advisors_eyebrow", widget: "string" }
+          - { label: "Advisors Title", name: "advisors_title", widget: "string" }
+          - { label: "Advisors Subtitle", name: "advisors_subtitle", widget: "text" }
+          - { label: "Advisor 1 Name", name: "advisor1_name", widget: "string" }
+          - { label: "Advisor 1 Role", name: "advisor1_role", widget: "string" }
+          - { label: "Advisor 1 Bio", name: "advisor1_bio", widget: "text" }
+          - { label: "Advisor 2 Name", name: "advisor2_name", widget: "string" }
+          - { label: "Advisor 2 Role", name: "advisor2_role", widget: "string" }
+          - { label: "Advisor 2 Bio", name: "advisor2_bio", widget: "text" }
+          - { label: "Advisor 3 Name", name: "advisor3_name", widget: "string" }
+          - { label: "Advisor 3 Role", name: "advisor3_role", widget: "string" }
+          - { label: "Advisor 3 Bio", name: "advisor3_bio", widget: "text" }
+          - { label: "Advisor 4 Name", name: "advisor4_name", widget: "string" }
+          - { label: "Advisor 4 Role", name: "advisor4_role", widget: "string" }
+          - { label: "Advisor 4 Bio", name: "advisor4_bio", widget: "text" }
 
       # --- 3. CONTACT PAGE (Text Only) ---
       - file: "content/contact.json"
@@ -69,8 +90,3 @@ collections:
           - { label: "Page Title", name: "contact_title", widget: "string" }
           - { label: "Page Description", name: "contact_desc", widget: "text" }
           - { label: "Contact Email Address", name: "contact_email", widget: "string" }
-
-# Board of Advisors
-          - { label: "Advisors Eyebrow", name: "advisors_eyebrow", widget: "string" }
-          - { label: "Advisors Title", name: "advisors_title", widget: "string" }
-          - { label: "Advisors Subtitle", name: "advisors_subtitle", widget: "text" }

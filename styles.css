@@ -316,6 +316,10 @@ ul { list-style: none; }
   gap: 28px;
 }
 
+.objectives-grid-three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .objective-card-full {
   grid-column: 1 / -1;
 }
@@ -539,6 +543,27 @@ ul { list-style: none; }
   letter-spacing: -0.01em;
 }
 
+.board-grid-advisors {
+  grid-template-columns: 1fr 1fr;
+}
+
+.board-card-advisor {
+  text-align: left;
+  padding: 32px 28px;
+}
+
+.board-card-advisor .board-avatar {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.board-bio {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+
 /* Tighten spacing when Advisors follows Directors */
 .board + .board {
   padding-top: 0;
@@ -692,7 +717,8 @@ ul { list-style: none; }
    ============================================================ */
 
 @media (max-width: 900px) {
-  .objectives-grid {
+  .objectives-grid,
+  .objectives-grid-three {
     grid-template-columns: 1fr;
   }
 
@@ -704,7 +730,8 @@ ul { list-style: none; }
     grid-template-columns: 1fr;
   }
 
-  .board-grid {
+  .board-grid,
+  .board-grid-advisors {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -762,7 +789,8 @@ ul { list-style: none; }
     padding: 56px 0 72px;
   }
 
-  .objectives-grid {
+  .objectives-grid,
+  .objectives-grid-three {
     grid-template-columns: 1fr;
   }
 
@@ -778,7 +806,8 @@ ul { list-style: none; }
     padding: 24px 0 72px;
   }
 
-  .board-grid {
+  .board-grid,
+  .board-grid-advisors {
     grid-template-columns: 1fr;
   }
 
