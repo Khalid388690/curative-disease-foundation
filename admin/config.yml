@@ -34,6 +34,10 @@ collections:
           - { label: "Card 2 Body", name: "card2_body", widget: "text" }
           - { label: "Card 3 Title", name: "card3_title", widget: "string" }
           - { label: "Card 3 Body", name: "card3_body", widget: "text" }
+          - { label: "Card 4 Title", name: "card4_title", widget: "string" }
+          - { label: "Card 4 Body", name: "card4_body", widget: "text" }
+          - { label: "Card 5 Title", name: "card5_title", widget: "string" }
+          - { label: "Card 5 Body", name: "card5_body", widget: "text" }
 
       # --- 2. ABOUT PAGE ---
       - file: "content/about.json"

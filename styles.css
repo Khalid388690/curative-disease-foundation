@@ -70,7 +70,7 @@ ul { list-style: none; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 72px;
+  min-height: 80px;
   gap: 24px;
 }
 
@@ -89,21 +89,14 @@ ul { list-style: none; }
   color: var(--teal);
 }
 
-.logo-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: var(--navy);
-  color: var(--teal-bright);
+.nav-logo {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-height: 56px;
+  background: transparent;
   flex-shrink: 0;
-}
-
-.logo-icon svg {
-  width: 26px;
-  height: 26px;
+  object-fit: contain;
 }
 
 .brand-text {
@@ -318,6 +311,22 @@ ul { list-style: none; }
 
 .objectives-grid-three {
   grid-template-columns: repeat(3, 1fr);
+}
+
+.objectives-grid-five {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.objectives-grid-five .objective-card {
+  grid-column: span 2;
+}
+
+.objectives-grid-five .objective-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.objectives-grid-five .objective-card:nth-child(5) {
+  grid-column: 4 / span 2;
 }
 
 .objective-card-full {
@@ -544,17 +553,40 @@ ul { list-style: none; }
 }
 
 .board-grid-advisors {
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
 }
 
 .board-card-advisor {
   text-align: left;
-  padding: 32px 28px;
+  padding: 32px 36px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "avatar name"
+    "avatar role"
+    "bio bio";
+  column-gap: 20px;
+  row-gap: 0;
 }
 
 .board-card-advisor .board-avatar {
-  margin-left: 0;
-  margin-right: 0;
+  grid-area: avatar;
+  margin: 0;
+  align-self: start;
+}
+
+.board-card-advisor .board-name {
+  grid-area: name;
+  align-self: end;
+}
+
+.board-card-advisor .board-role {
+  grid-area: role;
+  margin-top: 4px;
+}
+
+.board-card-advisor .board-bio {
+  grid-area: bio;
 }
 
 .board-bio {
@@ -718,8 +750,15 @@ ul { list-style: none; }
 
 @media (max-width: 900px) {
   .objectives-grid,
-  .objectives-grid-three {
+  .objectives-grid-three,
+  .objectives-grid-five {
     grid-template-columns: 1fr;
+  }
+
+  .objectives-grid-five .objective-card,
+  .objectives-grid-five .objective-card:nth-child(4),
+  .objectives-grid-five .objective-card:nth-child(5) {
+    grid-column: auto;
   }
 
   .objective-card-full {
@@ -730,9 +769,12 @@ ul { list-style: none; }
     grid-template-columns: 1fr;
   }
 
-  .board-grid,
-  .board-grid-advisors {
+  .board-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .board-grid-advisors {
+    grid-template-columns: 1fr;
   }
 
   .contact-layout {
@@ -741,6 +783,16 @@ ul { list-style: none; }
 }
 
 @media (max-width: 700px) {
+  .nav {
+    min-height: 68px;
+    gap: 12px;
+  }
+
+  .nav-logo {
+    height: 44px;
+    max-height: 44px;
+  }
+
   .nav-toggle {
     display: flex;
   }
@@ -748,7 +800,7 @@ ul { list-style: none; }
   .nav-links {
     display: none;
     position: absolute;
-    top: 72px;
+    top: 100%;
     left: 0;
     right: 0;
     flex-direction: column;
@@ -790,7 +842,8 @@ ul { list-style: none; }
   }
 
   .objectives-grid,
-  .objectives-grid-three {
+  .objectives-grid-three,
+  .objectives-grid-five {
     grid-template-columns: 1fr;
   }
 
