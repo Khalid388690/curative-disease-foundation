@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
 </head>
 <body>
 
@@ -31,6 +32,13 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html" class="active">Contact</a></li>
+        <li>
+          <button
+            type="button"
+            class="nav-donate"
+            zeffy-form-link="https://www.zeffy.com/embed/donation-form/donate-to-change-lives-32640?modal=true"
+          >Donate</button>
+        </li>
       </ul>
     </nav>
   </header>
@@ -78,26 +86,38 @@
           <button type="submit" class="btn btn-primary btn-full">Send Message</button>
         </form>
 
-        <aside class="contact-info">
-          <h2>Contact Information</h2>
-          <p class="contact-info-lead">
-            Prefer to reach us directly? Use the details below and we&rsquo;ll respond as soon as we can.
-          </p>
+        <div class="contact-sidebar">
+          <aside class="contact-info">
+            <h2>Contact Information</h2>
+            <p class="contact-info-lead">
+              Prefer to reach us directly? Use the details below and we&rsquo;ll respond as soon as we can.
+            </p>
 
-          <div class="contact-detail">
-            <div class="contact-detail-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
-              </svg>
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-detail-label">Email</p>
+                <a href="mailto:curativediseasefoundation@gmail.com" class="contact-detail-value">
+                  curativediseasefoundation@gmail.com
+                </a>
+              </div>
             </div>
-            <div>
-              <p class="contact-detail-label">Email</p>
-              <a href="mailto:curativediseasefoundation@gmail.com" class="contact-detail-value">
-                curativediseasefoundation@gmail.com
-              </a>
-            </div>
-          </div>
-        </aside>
+          </aside>
+
+          <aside class="contact-donate">
+            <h2>Support Our Work</h2>
+            <p>Help us continue our mission by making a donation.</p>
+            <button
+              type="button"
+              class="btn btn-primary btn-full"
+              zeffy-form-link="https://www.zeffy.com/embed/donation-form/donate-to-change-lives-32640?modal=true"
+            >Donate Now</button>
+          </aside>
+        </div>
 
       </div>
     </section>

@@ -131,6 +131,27 @@ ul { list-style: none; }
   font-weight: 600;
 }
 
+.nav-donate {
+  display: inline-block;
+  padding: 8px 16px;
+  font-family: var(--font);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--teal);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.nav-donate:hover {
+  background: var(--teal-bright);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(13, 148, 136, 0.38);
+}
+
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -744,6 +765,38 @@ ul { list-style: none; }
   color: var(--teal-bright);
 }
 
+.contact-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-donate {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  color: var(--white);
+  box-shadow: var(--shadow-lg);
+}
+
+.contact-donate h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+
+.contact-donate p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.contact-donate .btn {
+  margin-top: 0;
+}
+
 /* ============================================================
    Responsive
    ============================================================ */
@@ -869,8 +922,15 @@ ul { list-style: none; }
   }
 
   .contact-form,
-  .contact-info {
+  .contact-info,
+  .contact-donate {
     padding: 28px 22px;
+  }
+
+  .nav-donate {
+    width: 100%;
+    text-align: center;
+    padding: 12px 16px;
   }
 
   .footer-inner {
