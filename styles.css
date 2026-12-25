@@ -131,24 +131,34 @@ ul { list-style: none; }
   font-weight: 600;
 }
 
-.nav-donate {
-  display: inline-block;
+.nav-links .nav-donate,
+.nav-links button[zeffy-form-link] {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
   padding: 8px 16px;
   font-family: var(--font);
   font-size: 0.9rem;
   font-weight: 600;
+  line-height: 1.65;
   color: var(--white);
   background: var(--teal);
   border: none;
   border-radius: 8px;
-  cursor: pointer;
   box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
-  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+  vertical-align: middle;
+  transform: none;
 }
 
-.nav-donate:hover {
+.nav-links .nav-donate:hover,
+.nav-links button[zeffy-form-link]:hover {
   background: var(--teal-bright);
-  transform: translateY(-1px);
+  color: var(--white);
+  transform: none;
   box-shadow: 0 6px 16px rgba(13, 148, 136, 0.38);
 }
 
@@ -768,29 +778,31 @@ ul { list-style: none; }
 .contact-sidebar {
   display: flex;
   flex-direction: column;
-  gap: 20px;
 }
 
 .contact-donate {
-  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
+  margin-top: 24px;
+  background: var(--white);
+  border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 28px 32px;
-  color: var(--white);
-  box-shadow: var(--shadow-lg);
+  padding: 40px 36px;
+  color: var(--text);
+  box-shadow: var(--shadow);
 }
 
 .contact-donate h2 {
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.02em;
-  margin-bottom: 10px;
+  color: var(--navy);
+  margin-bottom: 12px;
 }
 
 .contact-donate p {
   font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-muted);
   line-height: 1.7;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 .contact-donate .btn {
